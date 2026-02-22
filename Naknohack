@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAKNOHACK - Shop Blox Fruit & Robux</title>
+    <style>
+        :root { --primary: #ff4500; --dark: #121212; --card: #1e1e1e; }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--dark); color: white; margin: 0; }
+        header { background: var(--primary); padding: 15px; text-align: center; font-size: 28px; font-weight: bold; position: sticky; top: 0; z-index: 100; }
+        nav { background: #333; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        
+        .section-title { text-align: center; margin: 40px 0 20px; color: var(--primary); text-transform: uppercase; }
+        .container { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; padding: 0 5%; }
+        
+        .card { background: var(--card); border: 1px solid #333; border-radius: 10px; overflow: hidden; transition: 0.3s; text-align: center; padding-bottom: 15px; }
+        .card:hover { transform: translateY(-5px); border-color: var(--primary); }
+        .card img { width: 100%; height: 160px; object-fit: cover; }
+        .price { color: #00ff00; font-size: 22px; font-weight: bold; margin: 10px 0; }
+        .btn-buy { background: var(--primary); color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; width: 80%; }
+
+        /* Hiệu ứng nhấp nháy cho Túi mù giá cao */
+        .hot { border: 2px solid gold; animation: blink 1s infinite; }
+        @keyframes blink { 0% {box-shadow: 0 0 5px gold;} 50% {box-shadow: 0 0 20px gold;} 100% {box-shadow: 0 0 5px gold;} }
+    </style>
+</head>
+<body>
+
+<header>NAKNOHACK.COM</header>
+<nav>
+    <a href="#">TRANG CHỦ</a>
+    <a href="#">MUA ROBUX</a>
+    <a href="#">CÀY THUÊ</a>
+    <a href="#">TRÁI VĨNH VIỄN</a>
+</nav>
+
+<!-- PHẦN TÚI MÙ (RANDOM) -->
+<h2 class="section-title">🎁 TÚI MÙ MAY MẮN (CHIẾN THẦN NHÂN PHẨM)</h2>
+<div class="container">
+    <div class="card">
+        <img src="https://via.placeholder.com" alt="1k">
+        <h3>Túi Mù Siêu Rẻ</h3>
+        <div class="price">1.000đ</div>
+        <button class="btn-buy">MUA NGAY</button>
+    </div>
+    <div class="card">
+        <img src="https://via.placeholder.com" alt="50k">
+        <h3>Túi Mù VIP</h3>
+        <div class="price">50.000đ</div>
+        <button class="btn-buy">MUA NGAY</button>
+    </div>
+    <div class="card hot">
+        <img src="https://via.placeholder.com" alt="500k">
+        <h3>Túi Mù Độc Đắc</h3>
+        <div class="price">500.000đ</div>
+        <button class="btn-buy">MUA NGAY</button>
+    </div>
+</div>
+
+<!-- PHẦN DỊCH VỤ KHÁC -->
+<h2 class="section-title">⚔️ DỊCH VỤ GAME</h2>
+<div class="container">
+    <div class="card">
+        <img src="https://via.placeholder.com" alt="Robux">
+        <h3>Nạp Robux Chính Hãng</h3>
+        <p>Bảng giá: 10k = 80 Robux</p>
+        <button class="btn-buy">NẠP NGAY</button>
+    </div>
+    <div class="card">
+        <img src="https://via.placeholder.com" alt="Cay Thue">
+        <h3>Dịch Vụ Cày Thuê</h3>
+        <p>Up Level, Lấy Kiếm, Farm Beli</p>
+        <button class="btn-buy">ĐĂNG KÝ</button>
+    </div>
+</div>
+
+</body>
+</html>
